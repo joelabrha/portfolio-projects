@@ -4,7 +4,7 @@ This repository provides high-level technical summaries, architecture notes, and
 
 ---
 
-## 🏥 Senior Facility Management System  
+## Senior Facility Management System  
 **Tech Stack:** Vue.js · Flask · MySQL · AWS EC2 · RDS · Git  
 A full-stack web system built to support staff workflows for managing resident records and service tasks.
 
@@ -16,7 +16,7 @@ A full-stack web system built to support staff workflows for managing resident r
 
 ---
 
-## 📊 Resident Engagement Analytics Dashboard  
+## Resident Engagement Analytics Dashboard  
 **Tech Stack:** Python (Pandas) · Excel · Tableau  
 Used resident participation data to identify behavioral patterns and guide decision-making.
 
@@ -27,12 +27,12 @@ Used resident participation data to identify behavioral patterns and guide decis
 
 ---
 
-## 🔧 Additional Notes  
+## Additional Notes  
 - Some repositories are private due to academic or organizational code policies.
 - This portfolio focuses on architecture, reasoning, code practices, and cloud deployment thinking — the parts that matter most to how I solve problems.
 
 ---
 
-## 📬 Contact  
-**LinkedIn:** linkedin.com/in/joelabrha  
+## Contact  
+**LinkedIn:** www.linkedin.com/in/joel-abrha-22237b251 
 **Email:** joelabrha2@gmail.com
